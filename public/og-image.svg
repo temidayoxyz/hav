@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0F2321"/>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#16302D" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <path d="M120 440 L600 90 L1080 440 Z" fill="none" stroke="#C9A24B" stroke-width="3"/>
+  <line x1="600" y1="90" x2="600" y2="440" stroke="#C9A24B" stroke-width="1.5"/>
+
+  <text x="600" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="140" fill="#F2EDE2">Hav</text>
+  <text x="600" y="360" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#C9A24B" letter-spacing="10">SEAFOOD RESTAURANT — OSLO</text>
+
+  <text x="120" y="520" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#B7C6C2">Twelve courses, one ocean. The menu is written at noon.</text>
+  <text x="120" y="565" font-family="'Courier New', monospace" font-size="14" fill="#6E857F" letter-spacing="3">24 SEATS · ONE SEATING · SØRENGKAIA 3</text>
+</svg>

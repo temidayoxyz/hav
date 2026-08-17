@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservations — Hav</title>
+  <meta name="description" content="Book a table at Hav — reservations open the first of each month for the following month." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/hav/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Reservations</p>
+        <h1>Twenty-four seats, one seating</h1>
+        <p class="lede">Reservations open on the first of each month for the following month. We seat at 18:30 and 19:00, and the room is yours for the evening.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row" id="hours">
+                <dt>Seatings</dt>
+                <dd>18:30 and 19:00<br />Wednesday to Saturday</dd>
+              </div>
+              <div class="row">
+                <dt>Reservations</dt>
+                <dd>Open the 1st of each month<br />for the following month</dd>
+              </div>
+              <div class="row">
+                <dt>Address</dt>
+                <dd>Sørengkaia 3<br />0194 Oslo<br />Norway</dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:bord@hav-oslo.no">bord@hav-oslo.no</a></dd>
+              </div>
+              <div class="row">
+                <dt>Phone</dt>
+                <dd><a href="tel:+4722901450">+47 22 90 14 50</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Reservation form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">Party size</label>
+              <select id="cf-type">
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5+ guests (contact us)</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">Preferred evening</label>
+              <textarea id="cf-message" placeholder="e.g. 'Friday 12 September, 19:00 seating'" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Request a table</button>
+            <p class="form-note">We confirm within one working day.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
