@@ -92,7 +92,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Hav Restaurant AS · Oslo</span>
+      <span class="footer-copy">© 2026 Hav Restaurant AS, Oslo</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/hav" target="_blank" rel="noopener noreferrer" aria-label="Hav on GitHub">
         ${GH_ICON} temidayoxyz/hav
       </a>

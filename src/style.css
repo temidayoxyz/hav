@@ -13,7 +13,7 @@
   --rule: #D8D1C0;
   --rule-dark: #24403C;
   --serif: 'DM Serif Display', Georgia, serif;
-  --sans: 'Inter', 'Helvetica Neue', sans-serif;
+  --sans: 'Barlow', 'Helvetica Neue', sans-serif;
   --max: 1240px;
   --pad: clamp(1.5rem, 4vw, 3.5rem);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -72,10 +72,9 @@ ul { list-style: none; }
 }
 
 .kicker {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--gold);
   margin-bottom: 1rem;
 }
@@ -138,7 +137,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #9DB0AC;
   transition: color 0.2s var(--ease);
   position: relative;
@@ -269,7 +267,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to top, rgba(10, 26, 24, 0.95) 0%, rgba(10, 26, 24, 0.35) 55%, rgba(10, 26, 24, 0.5) 100%);
+  background: rgba(10,26,24,0.78);
 }
 
 .hero-copy {
@@ -287,9 +285,7 @@ ul { list-style: none; }
 }
 
 .hero-copy h1 em {
-  font-style: italic;
-  color: var(--gold);
-}
+  font-style: italic; font-family: var(--serif); }
 
 .hero-copy .lede {
   color: #B7C6C2;
@@ -311,9 +307,8 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.9rem 1.9rem;
-  transition: all 0.2s var(--ease);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-solid {
@@ -340,7 +335,7 @@ ul { list-style: none; }
 /* ── Sections ── */
 
 .section { padding: clamp(4rem, 8vw, 7rem) 0; }
-.section-deep { background: var(--deep-deep); border-top: 1px solid var(--rule-dark); border-bottom: 1px solid var(--rule-dark); }
+.section-deep { background: var(--deep-deep); }
 .section-sand { background: var(--sand); color: var(--ink); }
 .section-sand .kicker { color: #8F6F2A; }
 
@@ -373,7 +368,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--gold);
   border-bottom: 2px solid var(--gold);
   padding-bottom: 2px;
@@ -453,10 +447,9 @@ ul { list-style: none; }
 }
 
 .statement-attr {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #6E857F;
 }
 
@@ -481,7 +474,7 @@ ul { list-style: none; }
   width: 100%;
   aspect-ratio: 4/3;
   object-fit: cover;
-  transition: transform 0.5s var(--ease);
+  transition: transform 300ms var(--ease);
 }
 
 .dish-cell:hover img { transform: scale(1.04); }
@@ -566,7 +559,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to right, rgba(10, 26, 24, 0.94) 0%, rgba(10, 26, 24, 0.55) 60%, rgba(10, 26, 24, 0.3) 100%);
+  background: rgba(10,26,24,0.78);
 }
 
 .band-copy {
@@ -680,10 +673,9 @@ ul { list-style: none; }
 }
 
 .footer-col h4 {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #6E857F;
   margin-bottom: 1.1rem;
 }
@@ -741,7 +733,7 @@ ul { list-style: none; }
 .rv {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
 }
 
 .rv.in { opacity: 1; transform: none; }
@@ -754,7 +746,6 @@ ul { list-style: none; }
 
 .page-hero {
   padding: calc(68px + clamp(3rem, 6vw, 5rem)) 0 clamp(2rem, 4vw, 3rem);
-  border-bottom: 1px solid var(--rule-dark);
 }
 
 .page-hero h1 {
@@ -877,10 +868,9 @@ ul { list-style: none; }
 }
 
 .contact-info dt {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: #6E857F;
 }
 
@@ -901,10 +891,9 @@ ul { list-style: none; }
 
 .contact-form label {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: #6E857F;
   margin-bottom: 0.45rem;
 }
@@ -924,7 +913,7 @@ ul { list-style: none; }
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--gold);
 }
 
