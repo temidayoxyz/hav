@@ -924,3 +924,97 @@ ul { list-style: none; }
 .contact-form input::placeholder,
 .contact-form textarea::placeholder,
 .newsletter-form input::placeholder { color: #9DB0AC; }
+
+/* ── Homepage hero redesign (body.home only; interior pages unchanged) ──
+   Menu-board hero: paper menu card left carrying the hero content,
+   sea photo as a right vertical panel (~40%). */
+
+body.home .hero {
+  background: var(--deep);
+  display: grid;
+  grid-template-columns: 1fr minmax(320px, 40%);
+  grid-template-areas: "card photo";
+  align-items: stretch;
+  min-height: 92vh;
+  padding-top: 68px;
+}
+
+body.home .hero::after { display: none; }
+
+body.home .hero-media {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  grid-area: photo;
+  min-height: 100%;
+}
+
+body.home .hero-media img { filter: saturate(0.95); }
+
+body.home .hero-copy {
+  grid-area: card;
+  align-self: center;
+  justify-self: center;
+  width: calc(100% - (2 * clamp(1.25rem, 3vw, 2.5rem)));
+  max-width: 640px;
+  margin: clamp(2rem, 4vw, 3.5rem) 0;
+  padding: clamp(2rem, 4vw, 3.25rem);
+  background: var(--sand);
+  color: var(--ink);
+}
+
+body.home .hero-copy h1 { color: var(--ink); }
+
+body.home .hero-copy .lede { color: var(--ink-soft); }
+
+body.home .hero-menu-list {
+  margin-top: 1.75rem;
+  border-top: 1px solid var(--rule);
+}
+
+body.home .hero-menu-list li {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+body.home .hero-menu-note {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+body.home .hero-copy .hero-actions { margin-top: 2rem; }
+
+body.home .hero-copy .btn-ghost {
+  border-color: var(--ink-soft);
+  color: var(--ink);
+}
+
+body.home .hero-copy .btn-ghost:hover {
+  border-color: var(--deep);
+  background: var(--deep);
+  color: var(--sand);
+}
+
+@media (max-width: 860px) {
+  body.home .hero {
+    grid-template-columns: 1fr;
+    grid-template-areas: "card" "photo";
+    min-height: 0;
+  }
+
+  body.home .hero-copy {
+    width: calc(100% - (2 * var(--pad)));
+    margin: clamp(1.5rem, 5vw, 2.5rem) 0;
+  }
+
+  body.home .hero-media {
+    height: 320px;
+    min-height: 0;
+  }
+}
