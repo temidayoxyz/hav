@@ -423,7 +423,7 @@ ul { list-style: none; }
   margin-top: 1.5rem;
   font-size: 0.78rem;
   letter-spacing: 0.08em;
-  color: #6E857F;
+  color: #778D87;
 }
 
 /* ── Statement ── */
@@ -450,7 +450,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: #6E857F;
+  color: #778D87;
 }
 
 /* ── Dish gallery ── */
@@ -666,7 +666,7 @@ ul { list-style: none; }
 
 .footer-desc {
   font-size: 0.85rem;
-  color: #6E857F;
+  color: #778D87;
   line-height: 1.6;
   margin: 0.8rem 0 0;
   max-width: 30ch;
@@ -676,7 +676,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: #6E857F;
+  color: #778D87;
   margin-bottom: 1.1rem;
 }
 
@@ -713,7 +713,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #4E625E;
+  color: #758581;
 }
 
 .gh-link {
@@ -721,7 +721,7 @@ ul { list-style: none; }
   align-items: center;
   gap: 0.4rem;
   font-size: 0.75rem;
-  color: #6E857F;
+  color: #778D87;
   transition: color 0.2s;
 }
 
@@ -871,7 +871,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: #6E857F;
+  color: #778D87;
 }
 
 .contact-info dd {
@@ -894,7 +894,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  color: #6E857F;
+  color: #778D87;
   margin-bottom: 0.45rem;
 }
 
@@ -919,4 +919,8 @@ ul { list-style: none; }
 
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
-.form-note { font-size: 0.78rem; color: #6E857F; }
+.form-note { font-size: 0.78rem; color: #778D87; }
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder,
+.newsletter-form input::placeholder { color: #9DB0AC; }
